@@ -1028,7 +1028,7 @@ section h2::after{content:none!important;display:none!important}
 .project-role>span{color:#a99bd5;font-size:10px;font-weight:700;letter-spacing:1px}
 .project-role>strong{color:#f1effb;font-size:16px;font-weight:650}
 .project-role>small{color:#b5b6c9;font-size:13px}
-.project-scope-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0 0 18px}
+.project-scope-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0 0 18px}
 .project-scope-row{display:grid;align-content:start;gap:7px;padding:13px;border:1px solid #373a56;border-radius:8px;background:#171b31}
 .project-scope-row>strong{color:#bba8f2;font-size:10px;letter-spacing:.65px}
 .project-scope-row>span{color:#c1c5d7;font-size:12px;line-height:1.55}
@@ -1038,6 +1038,26 @@ section h2::after{content:none!important;display:none!important}
 :root[data-theme="light"] .project-role>strong{color:#302b45}
 :root[data-theme="light"] .project-role>small,:root[data-theme="light"] .project-scope-row>span{color:#555166}
 :root[data-theme="light"] .project-scope-row{background:#f6f4fa;border-color:#ddd7e8}
+.ai-erp-image{display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 50% 0%,#4c397955,transparent 60%),linear-gradient(145deg,#171a30,#101426)}
+.ai-erp-flow{width:min(100%,540px);padding:15px;border:1px solid #44415f;border-radius:12px;background:#171b31;box-shadow:0 14px 34px #06081780;color:#eeeafa}
+.ai-erp-heading{display:flex;align-items:center;gap:9px;padding-bottom:12px;border-bottom:1px solid #343750;color:#d3c4ff;font-size:10px;font-weight:700;letter-spacing:.9px}
+.ai-erp-heading>i{font-size:16px}.ai-erp-heading small{margin-left:auto;color:#8d8aa7;font-size:8px;font-weight:500;letter-spacing:.35px}
+.ai-erp-inputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:13px}
+.ai-erp-inputs>span,.ai-erp-outputs>span{display:flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:7px;border:1px solid #393a57;border-radius:7px;background:#20243d;color:#c9c8da;text-align:center;font-size:9px}
+.ai-erp-inputs i,.ai-erp-outputs i{color:#b69cff;font-size:12px}
+.ai-erp-connector{display:flex;align-items:center;justify-content:center;gap:8px;padding:9px 0;color:#9692af;font-size:8px;font-weight:700;letter-spacing:.8px}
+.ai-erp-connector i{color:#b9a3f2;font-size:13px}
+.ai-erp-engine{display:flex;align-items:center;gap:11px;padding:11px 13px;border:1px solid #715bb0;border-radius:8px;background:linear-gradient(110deg,#302953,#23213c);box-shadow:0 0 22px #785bd51c}
+.ai-erp-engine>i{color:#c6a9ff;font-size:20px}.ai-erp-engine>div{display:grid;gap:3px}.ai-erp-engine strong{font-size:12px;color:#f1ecff}.ai-erp-engine small{font-size:9px;color:#b6b1ca}
+.ai-erp-outputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:9px}
+:root[data-theme="light"] .ai-erp-image{background:radial-gradient(ellipse at 50% 0%,#c7b4ef99,transparent 62%),linear-gradient(145deg,#ebe7f4,#dfd9eb)}
+:root[data-theme="light"] .ai-erp-flow{background:#f5f2fa;border-color:#d2cbe0;color:#302b45;box-shadow:0 12px 28px #34285c1c}
+:root[data-theme="light"] .ai-erp-heading{border-color:#e0dbea;color:#634a9c}
+:root[data-theme="light"] .ai-erp-heading small,:root[data-theme="light"] .ai-erp-connector{color:#6c687d}
+:root[data-theme="light"] .ai-erp-inputs>span,:root[data-theme="light"] .ai-erp-outputs>span{background:#fff;border-color:#ddd7e8;color:#514b63}
+:root[data-theme="light"] .ai-erp-engine{border-color:#a88dd9;background:linear-gradient(110deg,#e9e1f8,#f0ecf8)}
+:root[data-theme="light"] .ai-erp-engine strong{color:#302b45}:root[data-theme="light"] .ai-erp-engine small{color:#5d5770}
+@media(max-width:575.98px){.ai-erp-image{padding:14px}.ai-erp-flow{padding:11px}.ai-erp-heading small{font-size:7px}.ai-erp-inputs>span,.ai-erp-outputs>span{font-size:8px;padding:5px;gap:4px}}
 .core-stack-panel{padding:22px 24px;border:1px solid #393b59;border-radius:13px;background:linear-gradient(145deg,#191d35,#15192e)}
 .core-stack-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:17px;padding-bottom:13px;border-bottom:1px solid #343751;color:#a99bd5;font-size:11px;font-weight:700;letter-spacing:1px}
 .core-stack-heading span:last-child{color:#9290a9;font-size:10px;font-weight:500;letter-spacing:.3px}
